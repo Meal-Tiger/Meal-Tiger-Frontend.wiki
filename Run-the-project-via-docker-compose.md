@@ -22,3 +22,7 @@ services:
   * The URL, where your OIDC-Provider specifies the Endpoints
 * OIDC_CLIENT_ID
   * your OIDC client ID
+
+# starting the project
+Now you can start the project via docker compose:
+`docker compose up -d`
