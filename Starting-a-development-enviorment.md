@@ -12,5 +12,7 @@ You need to have Docker installed on your system
 
 ## Edit the environment variables in the provided compose file, to fit your backend
 
+[How to configure the environment variables](https://github.com/Meal-Tiger/Meal-Tiger-Frontend/wiki/Run-the-project-via-docker-compose#configure-the-project-via-environment-variables)
+
 ## Start the development server via the provided compose file
 `docker compose -f ./docker-compose-dev.yml up`
