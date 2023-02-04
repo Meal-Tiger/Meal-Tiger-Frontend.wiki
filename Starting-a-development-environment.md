@@ -7,7 +7,7 @@ You need to have Docker installed on your system
 ## Clone the repo
 `git clone https://github.com/Meal-Tiger/Meal-Tiger-Frontend.git`
 
-## open the _react-frontend_ folder in your terminal
+## Open the _react-frontend_ folder in your terminal
 `cd react-frontend`
 
 ## Edit the environment variables in the provided compose file, to fit your backend
